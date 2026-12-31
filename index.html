@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IN FIGHT ACADEMY — Nunca desista</title>
+<meta name="description" content="IN FIGHT ACADEMY: treinos e aulas às terças e sextas, às 20h, com o Professor Jonathan. Primeira aula experimental — chama no WhatsApp!">
+<link rel="icon" href="img/logo.png">
+<style>
+:root{--yellow:#f5c518;--bg:#0d0d0d;--panel:#141414;--text:#fff;--muted:#c9c9c9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Arial Narrow',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+header{position:absolute;top:0;left:0;right:0;z-index:10}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;gap:12px;padding:18px 22px}
+.nav img{height:52px}
+.nav .brand{font-weight:900;letter-spacing:.14em;font-size:.95rem}
+.nav .brand span{color:var(--yellow)}
+.nav .links{margin-left:auto;display:flex;gap:26px;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.nav .links a:hover,.nav .links a.ativo{color:var(--yellow)}
+.btn{display:inline-block;background:var(--yellow);color:#111;font-weight:900;letter-spacing:.1em;text-transform:uppercase;
+font-size:.85rem;padding:14px 26px;border:2px solid var(--yellow)}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn:hover{filter:brightness(1.1)}
+.hero{min-height:92vh;display:flex;align-items:center;position:relative;
+background:linear-gradient(90deg,rgba(0,0,0,.88) 30%,rgba(0,0,0,.35) 75%),url('img/site-02.jpg') center/cover}
+.hero .inner{max-width:1200px;margin:auto;padding:130px 22px 80px;width:100%}
+.hero h1{font-size:clamp(3.2rem,11vw,7.5rem);line-height:.95;font-weight:900;letter-spacing:.01em;text-transform:uppercase}
+.hero h1 span{color:var(--yellow)}
+.hero .tag{margin:22px 0 6px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.95rem}
+.hero .tag b{color:var(--yellow)}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.features{background:#000;border-top:1px solid #222}
+.features .row{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.feature{padding:44px 30px;text-align:center;border-left:1px solid #1e1e1e;position:relative;overflow:hidden}
+.feature::before{content:'';position:absolute;inset:0;background-size:cover;background-position:center;opacity:.16;filter:grayscale(1)}
+.feature:nth-child(1)::before{background-image:url('img/site-03.jpg')}
+.feature:nth-child(2)::before{background-image:url('img/site-04.jpg')}
+.feature:nth-child(3)::before{background-image:url('img/site-05.jpg')}
+.feature>*{position:relative}
+.feature .ico{width:64px;height:64px;margin:0 auto 14px;border:2px solid #fff;border-radius:50%;
+display:flex;align-items:center;justify-content:center;font-size:1.6rem;background:rgba(0,0,0,.6)}
+.feature h3{color:var(--yellow);letter-spacing:.16em;text-transform:uppercase;font-size:.95rem;margin-bottom:8px}
+.feature p{color:var(--muted);font-size:.95rem}
+section{max-width:1200px;margin:auto;padding:84px 22px}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+h2 span{color:var(--yellow)}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;background:var(--panel)}
+.sobre .txt{padding:56px 48px}
+.sobre .txt p{color:var(--muted);margin:18px 0}
+.sobre .foto{background:url('img/site-01.jpg') center/cover;min-height:420px;filter:grayscale(.35)}
+.equipe{text-align:center}
+.equipe .sub{color:var(--muted);max-width:680px;margin:14px auto 40px;text-transform:uppercase;letter-spacing:.08em;font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;text-align:left}
+.card{background:#181818}
+.card .ph{height:300px;background-size:cover;background-position:center;filter:grayscale(1);transition:filter .3s}
+.card:hover .ph{filter:grayscale(0)}
+.card.destaque{outline:3px solid var(--yellow);outline-offset:-3px}
+.card.destaque .ph{filter:grayscale(0)}
+.card .info{padding:18px;text-align:center}
+.card .info strong{letter-spacing:.14em;text-transform:uppercase}
+.card .info div{color:var(--muted);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+.horario{text-align:center;background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.82)),url('img/site-06.jpg') center/cover;
+padding:80px 22px;border-top:1px solid #222;border-bottom:1px solid #222}
+.horario .big{font-size:clamp(2.2rem,7vw,4rem);font-weight:900;text-transform:uppercase}
+.horario .big span{color:var(--yellow)}
+.horario p{color:var(--muted);margin:12px auto 28px;max-width:560px}
+.valores{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.valores span{border:2px solid var(--yellow);color:var(--yellow);padding:8px 20px;font-weight:900;
+letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+footer{text-align:center;color:#999;padding:36px 22px;font-size:.9rem}
+footer a{color:var(--yellow)}
+@media(max-width:760px){.nav .links{display:none}.sobre{grid-template-columns:1fr}.sobre .foto{min-height:280px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<img src="img/logo.png" alt="IN FIGHT ACADEMY">
+<div class="brand">IN FIGHT <span>ACADEMY</span></div>
+<div class="links">
+<a class="ativo" href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#equipe">Equipe</a>
+<a href="#horarios">Horários</a><a href="https://www.instagram.com/in_fight_/" target="_blank" rel="noopener">Instagram</a>
+<a href="https://in-fight-academy.onrender.com/">App do aluno</a>
+</div></div></header>
+
+<div class="hero" id="inicio"><div class="inner">
+<h1>Nunca<br><span>desista</span></h1>
+<p class="tag">Treinos e aulas com o Professor Jonathan<br><b>Vamos fazer isso juntos</b></p>
+<div class="ctas">
+<a class="btn ghost" href="#horarios">Ver horários ▾</a>
+<a class="btn" href="https://wa.me/5521986515759?text=Ol%C3%A1!%20Quero%20agendar%20minha%20primeira%20aula%20experimental%20na%20IN%20FIGHT%20ACADEMY%20%F0%9F%90%AF" target="_blank" rel="noopener">Aula experimental ›</a>
+</div>
+</div></div>
+
+<div class="features"><div class="row">
+<div class="feature"><div class="ico">🥋</div><h3>Treinos completos</h3>
+<p>Técnica, condicionamento e prática para todos os níveis — do primeiro dia ao atleta de competição.</p></div>
+<div class="feature"><div class="ico">🏆</div><h3>Professor campeão</h3>
+<p>Faixa preta de Taekwondo e vice-campeão mundial de Luta Livre comandando cada treino.</p></div>
+<div class="feature"><div class="ico">📱</div><h3>App do aluno</h3>
+<p>Presença, mensalidade, desafio do mês e alunos em destaque — tudo no celular, sem baixar nada.</p></div>
+</div></div>
+
+<section id="sobre"><div class="sobre">
+<div class="txt">
+<h2>Sobre <span>nós</span></h2>
+<p>A IN FIGHT ACADEMY nasceu da paixão do Professor Jonathan pelas artes marciais — uma jornada que começou na infância, inspirado pelos filmes de Jean-Claude Van Damme, e passou por Taekwondo, Kickboxing, Luta Livre, Jiu-Jitsu e Muay Thai.</p>
+<p>Aqui, arte marcial é estilo de vida: caráter, humildade e respeito vêm antes de qualquer medalha. Cada aluno avança no seu ritmo, com acompanhamento de perto e a força da equipe inteira.</p>
+<a class="btn" href="https://wa.me/5521986515759?text=Ol%C3%A1!%20Quero%20conhecer%20a%20IN%20FIGHT%20ACADEMY%20%F0%9F%90%AF" target="_blank" rel="noopener">Conhecer a equipe ›</a>
+</div>
+<div class="foto" role="img" aria-label="Treino da IN FIGHT ACADEMY"></div>
+</div></section>
+
+<section class="equipe" id="equipe">
+<h2>Conheça <span>o time</span></h2>
+<p class="sub">Treine com quem vive a arte marcial e fique mais perto do seu objetivo</p>
+<div class="cards">
+<div class="card"><div class="ph" style="background-image:url('img/site-03.jpg')"></div>
+<div class="info"><strong>Aulas em grupo</strong><div>Terças e sextas · 20h</div></div></div>
+<div class="card destaque"><div class="ph" style="background-image:url('img/site-02.jpg')"></div>
+<div class="info"><strong>Professor Jonathan</strong><div>Faixa preta · Vice-campeão mundial</div></div></div>
+<div class="card"><div class="ph" style="background-image:url('img/site-04.jpg')"></div>
+<div class="info"><strong>Aulas particulares</strong><div>Treino sob medida pra você</div></div></div>
+<div class="card"><div class="ph" style="background-image:url('img/site-05.jpg')"></div>
+<div class="info"><strong>Desafio do mês</strong><div>Constância que vira resultado</div></div></div>
+</div>
+<div class="valores">
+<span>Disciplina</span><span>Respeito</span><span>Humildade</span><span>Constância</span><span>Superação</span>
+</div>
+</section>
+
+<div class="horario" id="horarios">
+<div class="big">Terças e sextas <span>· 20h</span></div>
+<p>Horário dos treinos regulares. Chama no WhatsApp para saber o local e garantir sua primeira aula experimental.</p>
+<a class="btn" href="https://wa.me/5521986515759?text=Ol%C3%A1!%20Quero%20agendar%20minha%20primeira%20aula%20experimental%20na%20IN%20FIGHT%20ACADEMY%20%F0%9F%90%AF" target="_blank" rel="noopener">🐯 Agendar aula experimental</a>
+</div>
+
+<footer>
+<p><strong style="color:#fff">IN FIGHT ACADEMY</strong> · Professor Jonathan · Treinos e aulas</p>
+<p><a href="https://www.instagram.com/in_fight_/" target="_blank" rel="noopener">@in_fight_</a> · <a href="https://in-fight-academy.onrender.com/">App do aluno</a></p>
+</footer>
+</body>
+</html>
